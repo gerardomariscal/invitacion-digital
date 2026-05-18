@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitaciones Digitales | Partes de Matrimonio Web en Antofagasta</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display (Elegante) & Plus Jakarta Sans (Moderna y legible) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome para Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        champagne: {
+                            50: '#fbf8f3',
+                            100: '#f5edd9',
+                            200: '#ebdcb3',
+                            300: '#dec385',
+                            400: '#cfaa5c',
+                            500: '#c19341', // Color acento principal
+                            600: '#a67933',
+                            700: '#865f29',
+                        },
+                        charcoal: '#1c1c1c',
+                        olive: '#4a5343'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gold-gradient-bg {
+            background: linear-gradient(135deg, #fbf8f3 0%, #f5edd9 100%);
+        }
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(28, 28, 28, 0.4) 0%, rgba(28, 28, 28, 0.8) 100%);
+        }
+    </style>
+</head>
+<body class="font-sans bg-champagne-50 text-charcoal antialiased selection:bg-champagne-200">
+
+    <header class="fixed w-full top-0 z-50 bg-white/80 backdrop-blur-md border-b border-champagne-100 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-2">
+                <span class="font-serif text-2xl md:text-3xl font-semibold tracking-wide text-charcoal">
+                    Invitaciones<span class="text-champagne-500 font-light">Digitales</span>
+                </span>
+            </a>
+            
+            <!-- Menú de escritorio -->
+            <nav class="hidden md:flex space-x-8 items-center font-medium text-sm tracking-wide text-neutral-600">
+                <a href="#beneficios" class="hover:text-champagne-500 transition-colors">¿Por qué digital?</a>
+                <a href="#galeria" class="hover:text-champagne-500 transition-colors">Características</a>
+                <a href="#planes" class="hover:text-champagne-500 transition-colors">Planes</a>
+                <a href="#cotizador" class="hover:text-champagne-500 transition-colors">Cotizador</a>
+                <a href="#contacto" class="bg-champagne-500 hover:bg-champagne-600 text-white px-5 py-2.5 rounded-full shadow-sm hover:shadow-md transition-all">Cotizar por WhatsApp</a>
+            </nav>
+
+            <!-- Botón móvil -->
+            <button id="mobile-menu-btn" class="md:hidden p-2 text-charcoal hover:text-champagne-500 focus:outline-none" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Menú móvil colapsable -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-champagne-100 px-4 pt-2 pb-6 space-y-3 shadow-lg">
+            <a href="#beneficios" class="block py-2 text-neutral-600 font-medium hover:text-champagne-500">¿Por qué digital?</a>
+            <a href="#galeria" class="block py-2 text-neutral-600 font-medium hover:text-champagne-500">Características</a>
+            <a href="#planes" class="block py-2 text-neutral-600 font-medium hover:text-champagne-500">Planes</a>
+            <a href="#cotizador" class="block py-2 text-neutral-600 font-medium hover:text-champagne-500">Cotizador</a>
+            <a href="#contacto" class="block w-full text-center bg-champagne-500 text-white py-3 rounded-full font-medium">Cotizar por WhatsApp</a>
+        </div>
+    </header>
+
+    <section class="relative min-h-screen flex items-center justify-center bg-cover bg-center pt-20" style="background-image: url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=2000');">
+        <div class="absolute inset-0 hero-overlay"></div>
+        <div class="relative max-w-5xl mx-auto px-4 text-center text-white py-16 z-10">
+            <span class="inline-block bg-white/10 backdrop-blur-md text-champagne-200 border border-champagne-300/30 px-4 py-2 rounded-full text-sm font-semibold tracking-widest uppercase mb-6">
+                📍 Antofagasta, Chile & envíos a todo el país
+            </span>
+            <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-light tracking-wide mb-6 leading-tight">
+                La forma más <span class="italic font-normal text-champagne-200">elegante</span> de invitar a tus seres queridos
+            </h1>
+            <p class="max-w-2xl mx-auto text-lg sm:text-xl text-neutral-200 font-light mb-10 leading-relaxed">
+                Diseñamos partes de matrimonio web interactivos, rápidos y ecológicos que automatizan tus confirmaciones y emocionan a tus invitados.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#planes" class="w-full sm:w-auto bg-champagne-500 hover:bg-champagne-600 text-white font-medium px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 text-center">
+                    Ver Planes y Precios
+                </a>
+                <a href="#cotizador" class="w-full sm:w-auto bg-white/15 hover:bg-white/25 text-white font-medium px-8 py-4 rounded-full border border-white/30 backdrop-blur-sm transition-all text-center">
+                    Calcular Mi Presupuesto
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce hidden md:block">
+            <a href="#beneficios" class="text-white/60 hover:text-white transition-colors" aria-label="Ir abajo">
+                <i class="fa-solid fa-chevron-down text-2xl"></i>
+            </a>
+        </div>
+    </section>
+
+    <section id="beneficios" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="font-serif text-3xl sm:text-5xl font-light tracking-wide mb-4">
+                    ¿Por qué elegir un parte de <span class="italic text-champagne-500">matrimonio web</span>?
+                </h2>
+                <div class="h-1 w-20 bg-champagne-300 mx-auto mb-6"></div>
+                <p class="text-neutral-500 text-lg font-light">
+                    Los tiempos han cambiado. Tus invitados están a un clic de distancia y tú mereces planificar tu boda sin el estrés de llamadas interminables para confirmar asistencia.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Beneficio 1 -->
+                <div class="bg-champagne-50/50 p-8 rounded-3xl border border-champagne-100 hover:border-champagne-300 transition-all group hover:shadow-md">
+                    <div class="w-14 h-14 bg-champagne-100 rounded-2xl flex items-center justify-center text-champagne-500 mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-leaf text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold mb-3">100% Ecológico</h3>
+                    <p class="text-neutral-500 font-light leading-relaxed">
+                        Evita el desperdicio de papel y tinta. Tus invitaciones digitales no dañan el medio ambiente y perduran en el recuerdo sin ocupar espacio.
+                    </p>
+                </div>
+                <!-- Beneficio 2 -->
+                <div class="bg-champagne-50/50 p-8 rounded-3xl border border-champagne-100 hover:border-champagne-300 transition-all group hover:shadow-md">
+                    <div class="w-14 h-14 bg-champagne-100 rounded-2xl flex items-center justify-center text-champagne-500 mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-bolt text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold mb-3">Confirmación en Tiempo Real</h3>
+                    <p class="text-neutral-500 font-light leading-relaxed">
+                        Tus invitados confirman directo a tu WhatsApp o una planilla de Google Sheets automática. Sabrás quiénes asisten al instante.
+                    </p>
+                </div>
+                <!-- Beneficio 3 -->
+                <div class="bg-champagne-50/50 p-8 rounded-3xl border border-champagne-100 hover:border-champagne-300 transition-all group hover:shadow-md">
+                    <div class="w-14 h-14 bg-champagne-100 rounded-2xl flex items-center justify-center text-champagne-500 mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-map-location-dot text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold mb-3">Ubicación GPS Interactiva</h3>
+                    <p class="text-neutral-500 font-light leading-relaxed">
+                        Integración directa con Google Maps y Waze. Tus invitados de Antofagasta y otras regiones llegarán directo al evento sin perderse.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="py-24 gold-gradient-bg border-y border-champagne-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Columna Izquierda: Información de Características -->
+                <div class="lg:col-span-7 space-y-8">
+                    <div>
+                        <span class="text-champagne-600 text-sm font-semibold uppercase tracking-wider block mb-2">Experiencia de Usuario única</span>
+                        <h2 class="font-serif text-3xl sm:text-5xl font-light tracking-wide mb-6">
+                            Interactividad que enamora a primera vista
+                        </h2>
+                        <p class="text-neutral-600 font-light text-lg mb-8">
+                            Cada invitación se desarrolla minuciosamente en código nativo para garantizar que cargue de inmediato en teléfonos Android, iPhone o tablets bajo señal 4G/5G.
+                        </p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-champagne-200 text-champagne-600 flex items-center justify-center mt-1">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Cuenta Regresiva Emocionante</h4>
+                                <p class="text-neutral-500 font-light">Un reloj que marca los días, horas y minutos exactos para el gran momento.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-champagne-200 text-champagne-600 flex items-center justify-center mt-1">
+                                <i class="fa-solid fa-gift"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Mesa de Regalos y Cuentas de Transferencia</h4>
+                                <p class="text-neutral-500 font-light">Muestra elegantemente tu cuenta bancaria o código de novios sin opacar el diseño.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-champagne-200 text-champagne-600 flex items-center justify-center mt-1">
+                                <i class="fa-solid fa-music"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Música de Fondo e Itinerarios</h4>
+                                <p class="text-neutral-500 font-light">Acompaña la navegación con su canción especial y el programa del evento cronometrado.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Mockup Interactivo de celular -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-[310px] h-[630px] bg-charcoal rounded-[45px] p-4 shadow-2xl border-[10px] border-charcoal ring-4 ring-neutral-200 overflow-hidden">
+                        <!-- Parlante frontal celular -->
+                        <div class="absolute top-2 left-1/2 transform -translate-x-1/2 w-32 h-6 bg-charcoal rounded-full z-20 flex justify-center items-start pt-1">
+                            <div class="w-12 h-1 bg-neutral-600 rounded-full"></div>
+                        </div>
+                        
+                        <!-- Pantalla interna del teléfono con una simulación de invitación -->
+                        <div class="w-full h-full bg-white rounded-[32px] overflow-y-auto no-scrollbar relative flex flex-col pt-6 font-serif">
+                            <!-- Cabecera simulación -->
+                            <div class="p-6 text-center bg-stone-100 border-b border-stone-200">
+                                <span class="text-[10px] tracking-widest text-stone-500 block mb-1">¡NOS CASAMOS!</span>
+                                <h4 class="text-2xl font-light text-stone-800">Camilo & Javiera</h4>
+                                <p class="text-[10px] text-stone-400 mt-1 font-sans">27.02.2027 • Antofagasta</p>
+                            </div>
+                            <!-- Imagen simulación -->
+                            <div class="h-44 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&q=80&w=600');"></div>
+                            
+                            <!-- Cuenta regresiva simulación -->
+                            <div class="p-4 bg-stone-50 text-center border-y border-stone-100 font-sans">
+                                <div class="grid grid-cols-4 gap-1 text-center">
+                                    <div class="bg-white p-2 rounded-lg border border-stone-100"><span class="font-bold text-xs text-champagne-600">120</span><p class="text-[8px] text-stone-400">Días</p></div>
+                                    <div class="bg-white p-2 rounded-lg border border-stone-100"><span class="font-bold text-xs text-champagne-600">14</span><p class="text-[8px] text-stone-400">Hrs</p></div>
+                                    <div class="bg-white p-2 rounded-lg border border-stone-100"><span class="font-bold text-xs text-champagne-600">45</span><p class="text-[8px] text-stone-400">Min</p></div>
+                                    <div class="bg-white p-2 rounded-lg border border-stone-100"><span class="font-bold text-xs text-champagne-600">08</span><p class="text-[8px] text-stone-400">Seg</p></div>
+                                </div>
+                            </div>
+
+                            <!-- Botones simulación -->
+                            <div class="p-4 space-y-2 font-sans text-center">
+                                <span class="bg-emerald-600 text-white block py-2 rounded-xl text-xs font-semibold cursor-pointer shadow-sm">
+                                    <i class="fa-solid fa-check mr-1"></i> Confirmar Asistencia
+                                </span>
+                                <span class="bg-stone-800 text-white block py-2 rounded-xl text-xs font-semibold cursor-pointer shadow-sm">
+                                    <i class="fa-solid fa-map-location-dot mr-1"></i> Ver Mapa del Evento
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="planes" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-champagne-600 text-sm font-semibold uppercase tracking-wider block mb-2">Inversión Inteligente</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-light tracking-wide mb-4">
+                    Planes diseñados para tu comodidad
+                </h2>
+                <div class="h-1 w-20 bg-champagne-300 mx-auto mb-6"></div>
+                <p class="text-neutral-500 font-light text-lg">
+                    Sin suscripciones recurrentes ni cobros sorpresa. Elige el plan que mejor se adapte a lo que necesitas para tu gran día.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+                <!-- Plan Básico -->
+                <div class="bg-white p-8 rounded-3xl border border-neutral-200 flex flex-col justify-between hover:shadow-lg transition-all relative">
+                    <div>
+                        <h3 class="font-serif text-2xl font-light mb-2">Plan Esencial</h3>
+                        <p class="text-neutral-400 text-sm font-light mb-6">Ideal para bodas íntimas o presupuestos acotados</p>
+                        <div class="mb-6 flex items-baseline">
+                            <span class="text-4xl font-bold text-charcoal">$29.990</span>
+                            <span class="text-neutral-400 text-sm ml-2">CLP • Pago único</span>
+                        </div>
+                        <ul class="space-y-4 text-neutral-600 text-sm font-light">
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-500"></i> Diseño Responsivo</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-500"></i> Nombres, Fecha e Historia</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-500"></i> Reloj Cuenta Regresiva</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-500"></i> Mapa integrado Google Maps</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-500"></i> Botón simple de WhatsApp</li>
+                            <li class="flex items-center gap-3 text-neutral-300 line-through"><i class="fa-solid fa-xmark text-neutral-300"></i> Formulario avanzado Google Sheets</li>
+                            <li class="flex items-center gap-3 text-neutral-300 line-through"><i class="fa-solid fa-xmark text-neutral-300"></i> Música de fondo</li>
+                        </ul>
+                    </div>
+                    <div class="mt-8">
+                        <a href="#contacto" onclick="seleccionarPlan('Plan Esencial - $29.990 CLP')" class="block w-full text-center py-3 rounded-full border border-champagne-500 text-champagne-600 font-medium hover:bg-champagne-500 hover:text-white transition-all">
+                            Elegir Plan Esencial
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Plan Intermedio (Más popular) -->
+                <div class="bg-neutral-900 text-white p-8 rounded-3xl border border-champagne-400/50 flex flex-col justify-between hover:shadow-xl transition-all relative transform md:-translate-y-4">
+                    <span class="absolute top-0 right-1/2 transform translate-x-1/2 -translate-y-1/2 bg-champagne-500 text-white px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase shadow-md">
+                        ¡El más vendido!
+                    </span>
+                    <div>
+                        <h3 class="font-serif text-2xl font-light mb-2 text-champagne-100">Boda Perfecta</h3>
+                        <p class="text-neutral-400 text-sm font-light mb-6">El balance perfecto entre elegancia e interacción</p>
+                        <div class="mb-6 flex items-baseline">
+                            <span class="text-4xl font-bold text-champagne-300">$49.990</span>
+                            <span class="text-neutral-400 text-sm ml-2">CLP • Pago único</span>
+                        </div>
+                        <ul class="space-y-4 text-neutral-300 text-sm font-light">
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-400"></i> Todo lo del Plan Esencial</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-400"></i> Formulario de asistencia avanzado</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-400"></i> Base de datos en Google Sheets</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-400"></i> Sección Dress Code (Código de Vestuario)</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-400"></i> Mesa de Regalo o Cuenta de Ahorros</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-400"></i> Itinerario del Evento</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-400"></i> Música de fondo</li>
+                        </ul>
+                    </div>
+                    <div class="mt-8">
+                        <a href="#contacto" onclick="seleccionarPlan('Plan Boda Perfecta - $49.990 CLP')" class="block w-full text-center py-3.5 rounded-full bg-champagne-500 hover:bg-champagne-600 text-white font-medium shadow-md transition-all">
+                            Elegir Boda Perfecta
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Plan Premium -->
+                <div class="bg-white p-8 rounded-3xl border border-neutral-200 flex flex-col justify-between hover:shadow-lg transition-all relative">
+                    <div>
+                        <h3 class="font-serif text-2xl font-light mb-2">Plan Exclusivo</h3>
+                        <p class="text-neutral-400 text-sm font-light mb-6">Personalización absoluta e interacciones premium</p>
+                        <div class="mb-6 flex items-baseline">
+                            <span class="text-4xl font-bold text-charcoal">$79.990</span>
+                            <span class="text-neutral-400 text-sm ml-2">CLP • Pago único</span>
+                        </div>
+                        <ul class="space-y-4 text-neutral-600 text-sm font-light">
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-500"></i> Todo lo del Plan Boda Perfecta</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-500"></i> Galería fotográfica (Hasta 10 fotos)</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-500"></i> Playlist colaborativa de Spotify</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-500"></i> Modificaciones ilimitadas de última hora</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-500"></i> Hosting activo por 3 meses extra</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-champagne-500"></i> Soporte VIP vía WhatsApp</li>
+                        </ul>
+                    </div>
+                    <div class="mt-8">
+                        <a href="#contacto" onclick="seleccionarPlan('Plan Exclusivo - $79.990 CLP')" class="block w-full text-center py-3 rounded-full border border-champagne-500 text-champagne-600 font-medium hover:bg-champagne-500 hover:text-white transition-all">
+                            Elegir Plan Exclusivo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cotizador" class="py-24 bg-champagne-100/40 border-y border-champagne-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-champagne-600 text-sm font-semibold uppercase tracking-wider block mb-2">Simulador Digital</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-light tracking-wide mb-4">
+                    Cotiza a tu medida
+                </h2>
+                <p class="text-neutral-500 font-light">Selecciona el plan base y añade los complementos que desees para conocer el valor aproximado de tu proyecto.</p>
+            </div>
+
+            <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-xl border border-champagne-200">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Configuración del plan y extras -->
+                    <div class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-neutral-700 mb-2">1. Selecciona tu plan base:</label>
+                            <select id="calc-plan" class="w-full bg-champagne-50 border border-champagne-200 rounded-xl px-4 py-3 text-neutral-800 focus:outline-none focus:ring-2 focus:ring-champagne-500 transition-all font-medium">
+                                <option value="29990" data-name="Plan Esencial">Plan Esencial — $29.990</option>
+                                <option value="49990" data-name="Boda Perfecta" selected>Plan Boda Perfecta — $49.990</option>
+                                <option value="79990" data-name="Plan Exclusivo">Plan Exclusivo — $79.990</option>
+                            </select>
+                        </div>
+
+                        <div class="space-y-3">
+                            <label class="block text-sm font-semibold text-neutral-700 mb-2">2. Añade servicios adicionales (Opcional):</label>
+                            
+                            <label class="flex items-center gap-3 p-3 bg-neutral-50 rounded-xl border border-neutral-100 hover:border-champagne-200 cursor-pointer transition-all">
+                                <input type="checkbox" id="add-gallery" value="10000" class="w-5 h-5 rounded text-champagne-500 focus:ring-champagne-500 border-neutral-300">
+                                <div class="text-sm">
+                                    <span class="font-semibold block text-neutral-800">Galería Fotográfica (+$10.000)</span>
+                                    <span class="text-neutral-400 font-light text-xs">Muestra hermosas imágenes previas de la feliz pareja.</span>
+                                </div>
+                            </label>
+
+                            <label class="flex items-center gap-3 p-3 bg-neutral-50 rounded-xl border border-neutral-100 hover:border-champagne-200 cursor-pointer transition-all">
+                                <input type="checkbox" id="add-playlist" value="10000" class="w-5 h-5 rounded text-champagne-500 focus:ring-champagne-500 border-neutral-300">
+                                <div class="text-sm">
+                                    <span class="font-semibold block text-neutral-800">Sugerencias de Música Spotify (+$10.000)</span>
+                                    <span class="text-neutral-400 font-light text-xs">Permite a tus invitados armar la playlist de la fiesta.</span>
+                                </div>
+                            </label>
+
+                            <label class="flex items-center gap-3 p-3 bg-neutral-50 rounded-xl border border-neutral-100 hover:border-champagne-200 cursor-pointer transition-all">
+                                <input type="checkbox" id="add-pass" value="5000" class="w-5 h-5 rounded text-champagne-500 focus:ring-champagne-500 border-neutral-300">
+                                <div class="text-sm">
+                                    <span class="font-semibold block text-neutral-800">Pase Digital Individual (+$5.000)</span>
+                                    <span class="text-neutral-400 font-light text-xs">Código o imagen para controlar el acceso en portería.</span>
+                                </div>
+                            </label>
+
+                            <label class="flex items-center gap-3 p-3 bg-neutral-50 rounded-xl border border-neutral-100 hover:border-champagne-200 cursor-pointer transition-all">
+                                <input type="checkbox" id="add-extend" value="5000" class="w-5 h-5 rounded text-champagne-500 focus:ring-champagne-500 border-neutral-300">
+                                <div class="text-sm">
+                                    <span class="font-semibold block text-neutral-800">Hosting Extra 1 Mes (+$5.000)</span>
+                                    <span class="text-neutral-400 font-light text-xs">La web estará activa más tiempo posterior a la boda.</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Panel de precio dinámico -->
+                    <div class="bg-champagne-50 p-8 rounded-2xl border border-champagne-200 flex flex-col justify-between text-center md:text-left">
+                        <div>
+                            <span class="text-xs uppercase tracking-widest text-champagne-600 font-bold block mb-2">Resumen de Cotización</span>
+                            <h4 id="calc-resumen-title" class="font-serif text-2xl font-light text-charcoal mb-4">Plan Boda Perfecta</h4>
+                            <p class="text-neutral-500 text-sm font-light mb-6">Un diseño de carga rápida optimizado con interacciones premium y control de asistencia a través de Google Sheets.</p>
+                            
+                            <div class="h-px bg-champagne-200 my-4"></div>
+                            
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-neutral-400 text-sm">Valor Base:</span>
+                                <span id="calc-base-price" class="font-bold text-neutral-700">$49.990</span>
+                            </div>
+                            <div class="flex justify-between items-center mb-4">
+                                <span class="text-neutral-400 text-sm">Adicionales:</span>
+                                <span id="calc-extra-price" class="font-bold text-neutral-700">$0</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="text-center md:text-right mb-6">
+                                <p class="text-neutral-400 text-xs mb-1">Total Estimado</p>
+                                <p id="calc-total-price" class="text-4xl font-extrabold text-champagne-600">$49.990</p>
+                            </div>
+                            <button onclick="copiarCotizacionAFormulario()" class="w-full bg-champagne-500 hover:bg-champagne-600 text-white font-semibold py-3.5 rounded-full transition-all shadow-md">
+                                Reservar con estos Ajustes
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-3xl sm:text-5xl font-light tracking-wide mb-4">Resolvamos tus dudas</h2>
+                <div class="h-1 w-20 bg-champagne-300 mx-auto"></div>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="border border-neutral-200 rounded-2xl overflow-hidden bg-champagne-50/20">
+                    <button class="w-full text-left p-6 font-semibold flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
+                        <span>¿Cuánto tiempo tarda en estar lista mi invitación?</span>
+                        <i class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="p-6 pt-0 text-neutral-500 font-light text-sm leading-relaxed">
+                            Una vez que recibimos todo el material de los novios (fotos, textos, fechas y datos bancarios), nos demoramos un plazo máximo de 3 a 5 días hábiles en entregarte la primera versión preliminar.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="border border-neutral-200 rounded-2xl overflow-hidden bg-champagne-50/20">
+                    <button class="w-full text-left p-6 font-semibold flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
+                        <span>¿Cuánto tiempo estará "al aire" nuestro sitio web de bodas?</span>
+                        <i class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="p-6 pt-0 text-neutral-500 font-light text-sm leading-relaxed">
+                            El sitio web permanece activo de manera predeterminada hasta 1 mes posterior a la boda para que puedas revisar las confirmaciones y agradecimientos. Si necesitas mantenerla por más tiempo, puedes contratar meses adicionales en nuestros complementos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="border border-neutral-200 rounded-2xl overflow-hidden bg-champagne-50/20">
+                    <button class="w-full text-left p-6 font-semibold flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
+                        <span>¿Cómo funciona el control de asistencia con Google Sheets?</span>
+                        <i class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="p-6 pt-0 text-neutral-500 font-light text-sm leading-relaxed">
+                            Vinculamos el formulario interactivo de tu invitación a una hoja de cálculo exclusiva de Google. Cada vez que un invitado confirme su asistencia indicando cuántas personas lo acompañan y sus alergias, la planilla de Excel en la nube de ustedes se actualizará en tiempo real de forma invisible.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="border border-neutral-200 rounded-2xl overflow-hidden bg-champagne-50/20">
+                    <button class="w-full text-left p-6 font-semibold flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
+                        <span>Soy de fuera de Antofagasta, ¿puedo solicitar el servicio?</span>
+                        <i class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="p-6 pt-0 text-neutral-500 font-light text-sm leading-relaxed">
+                            ¡Totalmente! Al ser un servicio digital, cubrimos a novios de todo Chile, desde Arica hasta Punta Arenas. Toda la recopilación de datos y diseño del proyecto se realiza de forma cómoda en línea.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-24 bg-neutral-900 text-white relative">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-neutral-800 via-neutral-900 to-neutral-950 opacity-40"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-12">
+                <span class="text-champagne-300 text-sm font-semibold uppercase tracking-wider block mb-2">¿Comenzamos a diseñar?</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-light tracking-wide mb-4 text-champagne-100">
+                    Da el primer paso a tu boda
+                </h2>
+                <p class="text-neutral-400 font-light max-w-xl mx-auto">
+                    Completa el formulario a continuación para generar un mensaje personalizado a nuestro WhatsApp y te asesoraremos de inmediato.
+                </p>
+            </div>
+
+            <div class="bg-neutral-800 rounded-3xl p-6 sm:p-10 border border-neutral-700/60 shadow-2xl">
+                <form id="contact-form" onsubmit="enviarMensajeWhatsApp(event)" class="space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-neutral-400 mb-2 font-semibold">Tu Nombre o Nombres</label>
+                            <input type="text" id="contact-name" required placeholder="Ej: Marcela y Carlos" class="w-full bg-neutral-900 border border-neutral-700 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-champagne-500 transition-all">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-neutral-400 mb-2 font-semibold">Fecha tentativa de la boda</label>
+                            <input type="date" id="contact-date" required class="w-full bg-neutral-900 border border-neutral-700 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-champagne-500 transition-all">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-neutral-400 mb-2 font-semibold">Plan o Configuración elegida</label>
+                        <input type="text" id="contact-plan" required readonly value="Plan Boda Perfecta - $49.990 CLP" class="w-full bg-neutral-900 border border-neutral-700/50 rounded-xl px-4 py-3.5 text-champagne-300 font-semibold focus:outline-none cursor-not-allowed">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-neutral-400 mb-2 font-semibold">Mensaje adicional o consultas</label>
+                        <textarea id="contact-message" rows="4" placeholder="Cuéntanos si tienes alguna duda adicional o detalles especiales para tu boda..." class="w-full bg-neutral-900 border border-neutral-700 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-champagne-500 transition-all"></textarea>
+                    </div>
+
+                    <div class="pt-4">
+                        <button type="submit" class="w-full bg-champagne-500 hover:bg-champagne-600 text-white font-bold py-4 rounded-full shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 text-center flex items-center justify-center gap-3 text-lg">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i> Enviar Cotización por WhatsApp
+                        </button>
+                        <p class="text-neutral-400 text-xs text-center mt-3 font-light">Este botón abrirá tu WhatsApp listo para enviarnos tu solicitud estructurada.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-neutral-950 text-neutral-400 py-12 border-t border-neutral-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:text-left">
+            <div class="flex flex-col sm:flex-row justify-between items-center border-b border-neutral-900 pb-8 mb-8 gap-6">
+                <div>
+                    <span class="font-serif text-2xl text-white font-semibold">
+                        Invitaciones<span class="text-champagne-500 font-light">Digitales</span>
+                    </span>
+                    <p class="text-xs text-neutral-500 mt-2 font-light">Diseñando momentos memorables desde la Perla del Norte, Chile.</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="https://instagram.com" target="_blank" class="hover:text-champagne-500 transition-colors" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram text-xl"></i>
+                    </a>
+                    <a href="https://facebook.com" target="_blank" class="hover:text-champagne-500 transition-colors" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook text-xl"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
+                <p>&copy; 2026 Invitaciones Digitales. Todos los derechos reservados.</p>
+                <p>Hecho con <i class="fa-solid fa-heart text-champagne-500"></i> en Antofagasta, Chile 🇨🇱</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- Menú de Navegación Móvil ---
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Ocultar menú móvil tras hacer clic en una sección
+        const links = mobileMenu.querySelectorAll('a');
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // --- Lógica del Cotizador en Tiempo Real ---
+        const calcPlan = document.getElementById('calc-plan');
+        const addGallery = document.getElementById('add-gallery');
+        const addPlaylist = document.getElementById('add-playlist');
+        const addPass = document.getElementById('add-pass');
+        const addExtend = document.getElementById('add-extend');
+
+        const calcResumenTitle = document.getElementById('calc-resumen-title');
+        const calcBasePrice = document.getElementById('calc-base-price');
+        const calcExtraPrice = document.getElementById('calc-extra-price');
+        const calcTotalPrice = document.getElementById('calc-total-price');
+
+        // Inputs del Formulario de Contacto para vinculación
+        const contactPlanInput = document.getElementById('contact-plan');
+
+        function formatCLP(value) {
+            return '$' + value.toLocaleString('es-CL');
+        }
+
+        function calcularPrecio() {
+            const planValue = parseInt(calcPlan.value, 10);
+            const planName = calcPlan.options[calcPlan.selectedIndex].getAttribute('data-name');
+            
+            let extraValue = 0;
+            let extrasSeleccionados = [];
+
+            if (addGallery.checked) {
+                extraValue += parseInt(addGallery.value, 10);
+                extrasSeleccionados.push("Galería Fotográfica");
+            }
+            if (addPlaylist.checked) {
+                extraValue += parseInt(addPlaylist.value, 10);
+                extrasSeleccionados.push("Playlist Spotify");
+            }
+            if (addPass.checked) {
+                extraValue += parseInt(addPass.value, 10);
+                extrasSeleccionados.push("Pase Digital");
+            }
+            if (addExtend.checked) {
+                extraValue += parseInt(addExtend.value, 10);
+                extrasSeleccionados.push("Hosting Extra");
+            }
+
+            const total = planValue + extraValue;
+
+            // Actualizar resumen en el panel lateral
+            calcResumenTitle.innerText = planName;
+            calcBasePrice.innerText = formatCLP(planValue);
+            calcExtraPrice.innerText = formatCLP(extraValue);
+            calcTotalPrice.innerText = formatCLP(total);
+
+            // Actualizar input del formulario de contacto
+            let planDetalle = `${planName} - ${formatCLP(planValue)} CLP`;
+            if (extrasSeleccionados.length > 0) {
+                planDetalle += ` + Adicionales (${extrasSeleccionados.join(', ')})`;
+            }
+            planDetalle += ` | Total: ${formatCLP(total)} CLP`;
+            contactPlanInput.value = planDetalle;
+        }
+
+        // Registrar listeners para el simulador
+        calcPlan.addEventListener('change', calcularPrecio);
+        addGallery.addEventListener('change', calcularPrecio);
+        addPlaylist.addEventListener('change', calcularPrecio);
+        addPass.addEventListener('change', calcularPrecio);
+        addExtend.addEventListener('change', calcularPrecio);
+
+        // --- Vinculación de selección directa de planes a cotizador ---
+        function seleccionarPlan(nombrePlanCompleto) {
+            // Ajustar el select
+            if (nombrePlanCompleto.includes("Esencial")) {
+                calcPlan.value = "29990";
+            } else if (nombrePlanCompleto.includes("Perfecta")) {
+                calcPlan.value = "49990";
+            } else {
+                calcPlan.value = "79990";
+            }
+            
+            // Limpiar extras para respetar la selección limpia
+            addGallery.checked = false;
+            addPlaylist.checked = false;
+            addPass.checked = false;
+            addExtend.checked = false;
+            
+            calcularPrecio();
+        }
+
+        function copiarCotizacionAFormulario() {
+            // Hace foco en el primer input del formulario de contacto
+            document.getElementById('contacto').scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('contact-name').focus();
+        }
+
+        // --- Lógica del Acordeón FAQ ---
+        function toggleFaq(btn) {
+            const content = btn.nextElementSibling;
+            const icon = btn.querySelector('i');
+            
+            // Toggle de la rotación del ícono
+            icon.classList.toggle('rotate-180');
+
+            if (content.style.maxHeight) {
+                content.style.maxHeight = null;
+            } else {
+                content.style.maxHeight = content.scrollHeight + "px";
+            }
+        }
+
+        // --- Envío de Datos por WhatsApp ---
+        function enviarMensajeWhatsApp(event) {
+            event.preventDefault();
+
+            // Reemplaza este número por tu propio número de WhatsApp (Ejemplo: 56912345678)
+            // IMPORTANTE: Usa formato internacional sin el signo "+"
+            const miTelefono = "56972237081"; 
+
+            const nombre = document.getElementById('contact-name').value;
+            const fechaRaw = document.getElementById('contact-date').value;
+            const planSeleccionado = document.getElementById('contact-plan').value;
+            const mensajeExtra = document.getElementById('contact-message').value;
+
+            // Formatear la fecha para que se lea mejor (Ej: DD-MM-AAAA)
+            let fechaFormateada = "Por confirmar";
+            if(fechaRaw) {
+                const partesFecha = fechaRaw.split("-");
+                fechaFormateada = `${partesFecha[2]}/${partesFecha[1]}/${partesFecha[0]}`;
+            }
+
+            // Construcción del texto elegante para enviar a WhatsApp
+            const textoMensaje = `¡Hola! Me interesa cotizar una invitación web interactiva para mi boda. Aquí tienes mis detalles:\n\n` +
+                                 `🤵👰 *Novios:* ${nombre}\n` +
+                                 `📅 *Fecha de Boda:* ${fechaFormateada}\n` +
+                                 `💎 *Plan Elegido:* ${planSeleccionado}\n` +
+                                 `💬 *Mensaje/Consultas:* ${mensajeExtra ? mensajeExtra : 'Ninguna'}\n\n` +
+                                 `Quedo atento(a) a tu respuesta para empezar a definir el diseño. ¡Muchas gracias!`;
+
+            // Codificar el texto para la URL de WhatsApp
+            const urlWhatsApp = `https://api.whatsapp.com/send?phone=${miTelefono}&text=${encodeURIComponent(textoMensaje)}`;
+
+            // Redireccionar al usuario a WhatsApp
+            window.open(urlWhatsApp, '_blank');
+        }
+
+        // Ejecutar cálculo inicial al cargar
+        window.onload = function() {
+            calcularPrecio();
+        };
+    </script>
+</body>
+</html>
